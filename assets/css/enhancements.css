@@ -171,6 +171,17 @@
 /* 6. Typography & Spacing Fixes */
 p {
     line-height: 1.7;
+    font-size: 16.5px;
+}
+
+/* Expand About Me section header text container width to cover empty side spaces */
+#about-section .section-header {
+    max-width: 1100px !important;
+}
+
+#about-section .section-header p {
+    font-size: 17.5px;
+    line-height: 1.8;
 }
 
 h1,
@@ -278,3 +289,32 @@ h3 {
     justify-content: center;
     gap: 10px; /* Optional for spacing */
 }
+
+/* Work Responsibilities Lists inside Resume Items */
+.work-responsibilities {
+    margin-top: 15px;
+    padding-left: 20px;
+    list-style-type: disc;
+    color: #d1d3d6;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.resume-item:hover .work-responsibilities {
+    color: var(--tj-white) !important;
+}
+
+.work-responsibilities li {
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
+
+.merit-scholarship a {
+    color: var(--tj-theme-primary) !important;
+    transition: color 0.3s ease;
+}
+
+.resume-item:hover .merit-scholarship a {
+    color: var(--tj-white) !important;
+}
+
