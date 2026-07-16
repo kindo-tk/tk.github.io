@@ -318,3 +318,24 @@ h3 {
     color: var(--tj-white) !important;
 }
 
+/* 9. Hero Designation Styling */
+.hero-subtitle .current-role {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--tj-theme-primary);
+    background: linear-gradient(135deg, var(--tj-theme-primary) 0%, #c4a1ff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+    letter-spacing: 0.5px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+    .hero-subtitle .current-role {
+        font-size: 18px;
+    }
+}
+

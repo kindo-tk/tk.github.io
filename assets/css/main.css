@@ -2045,6 +2045,7 @@ body.loaded {
 	font-size: 25px;
 	text-transform: uppercase;
 	margin-bottom: 8px;
+	line-height: 1.35;
 }
 
 /* END: Resume Section */
